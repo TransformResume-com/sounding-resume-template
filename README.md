@@ -10,6 +10,14 @@
 
 A one-page A4 resume for clinical psychology trainees and freshers. Section titles hang in a quiet left column with the details at the right, and a supervised hours table lists each setting, the hours and the supervisor's role. Heather mauve on a serif and sans pairing, no photo, full-width header, clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for clinical psychology trainees and freshers.
+
+## Keywords
+
+Sounding resume template, Sounding resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
